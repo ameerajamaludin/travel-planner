@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+private/
+*.local.json
+coverage/
+playwright-report/
+test-results/
+*.log
+.DS_Store

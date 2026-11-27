@@ -1,0 +1,11 @@
+# Deployment guide
+1. Create private GitHub repo initially; extract kit; ensure `git check-ignore private/korea-trip-2026.local.json .env.local` succeeds before commit. Remove private folder from any public distribution.
+2. Install supported Node LTS and npm; verify Next.js/Vercel compatibility; pin versions after spike. Initialize app only in phase 1.
+3. Create Supabase dev and production projects (or local dev + prod). Apply migrations in order; generate types; verify RLS and private buckets; never use prod personal data in dev.
+4. Configure Google OAuth in Google Cloud: consent screen, authorized callback from Supabase dashboard; client ID/secret stored in Supabase provider config. Set site URL and exact allowed local/prod callback URLs; verify public registration and consent-screen publishing/test-user restrictions. No wildcard production redirects.
+5. Create Vercel project from GitHub, set environment values from template, distinguish preview/prod, server-only secrets. Validate supported runtime, function duration/payload limits and direct uploads. Hobby suitability/quotas must be checked against current terms; upgrade only with approval.
+6. Configure map provider after licensing and attribution check. Validate Gemini models with disposable key in app settings; no shared key. Verify pricing/grounding terms and privacy disclosures using current official docs.
+7. Run release tests in staging; check mobile PWA, PDF fonts, OAuth, two-user isolation, key deletion, account deletion and offline cache. Deploy production only after gates pass. Smoke test login, trip creation, manual planner, key setup, grounding, proposal approval and PDF export.
+8. Import private trip manually through confirmed UI. Verify actual tickets, hotel costs, exchange rate and dates. Download offline copy and test airplane mode.
+
+Rollback: Vercel previous deployment; database migrations forward-fix or tested reversible migration, never destructive rollback without backup. Monitor provider dashboards for quotas/errors. Initial fixed cost target RM0, not guarantee. User Gemini charges separate. References to verify during implementation: https://ai.google.dev/gemini-api/docs ; https://ai.google.dev/gemini-api/docs/pricing ; https://supabase.com/docs ; https://vercel.com/docs ; https://nextjs.org/docs .

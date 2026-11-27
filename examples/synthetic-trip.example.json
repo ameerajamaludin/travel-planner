@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "trip": {
+    "name": "Synthetic Korea trip",
+    "start_date": "2027-01-10",
+    "end_date": "2027-01-12",
+    "base_currency": "MYR",
+    "additional_funds_minor": 100000,
+    "krw_per_base": "330",
+    "destinations": [
+      {
+        "name": "Seoul"
+      }
+    ],
+    "budget_categories": [
+      {
+        "name": "Food",
+        "target_minor": 20000,
+        "funding_bucket": "additional"
+      }
+    ]
+  },
+  "notes": [
+    "Fictional fixture; rate illustrative, not market quote."
+  ]
+}
