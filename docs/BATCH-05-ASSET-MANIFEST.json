@@ -1,0 +1,146 @@
+{
+  "batch": "05",
+  "assets": [
+    {
+      "id": "feature-budget",
+      "path": "public/illustrations/features/feature-budget.svg",
+      "master": "design-source/masters/batch-05-features/feature-budget.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 1439,
+      "sha256": "95f70b06a0d466df34cc436104256bbbf628dce6ad5becc0e8a0ef35b41c9027",
+      "source": "Original vector geometry",
+      "alt": "budget travel feature illustration"
+    },
+    {
+      "id": "feature-bookings",
+      "path": "public/illustrations/features/feature-bookings.svg",
+      "master": "design-source/masters/batch-05-features/feature-bookings.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 1680,
+      "sha256": "e4b483a93c8da96439dbea56a830777e00ac1d4c701920072c1fabe8c97b6027",
+      "source": "Original vector geometry",
+      "alt": "bookings travel feature illustration"
+    },
+    {
+      "id": "feature-packing",
+      "path": "public/illustrations/features/feature-packing.svg",
+      "master": "design-source/masters/batch-05-features/feature-packing.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 1467,
+      "sha256": "c1470d23fa4e24b51dd6617b2f68b0288d259fc360f8bcc67d68adb863851dbf",
+      "source": "Original vector geometry",
+      "alt": "packing travel feature illustration"
+    },
+    {
+      "id": "feature-itinerary",
+      "path": "public/illustrations/features/feature-itinerary.svg",
+      "master": "design-source/masters/batch-05-features/feature-itinerary.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 2303,
+      "sha256": "94e3f1327077f490f68fb4c6e4912a4eaa669a255cc52d2190c56a79dd11cad9",
+      "source": "Original vector geometry",
+      "alt": "itinerary travel feature illustration"
+    },
+    {
+      "id": "feature-map",
+      "path": "public/illustrations/features/feature-map.svg",
+      "master": "design-source/masters/batch-05-features/feature-map.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 1745,
+      "sha256": "104863678d3bfa5ba90d82c1e90af06eb234edfeedb85e2f245a174cab1da06c",
+      "source": "Original vector geometry",
+      "alt": "map travel feature illustration"
+    },
+    {
+      "id": "feature-wishlist",
+      "path": "public/illustrations/features/feature-wishlist.svg",
+      "master": "design-source/masters/batch-05-features/feature-wishlist.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 1745,
+      "sha256": "f2a0628e06c21b8a20af8157d59645effe7cc569e6c54e75eb233ca18773cec9",
+      "source": "Original vector geometry",
+      "alt": "wishlist travel feature illustration"
+    },
+    {
+      "id": "feature-ai",
+      "path": "public/illustrations/features/feature-ai.svg",
+      "master": "design-source/masters/batch-05-features/feature-ai.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 527630,
+      "sha256": "5052a41dab9cee46829f447bd7d5a9377829eed0f190bf319399fd26880f7994",
+      "source": "Original vector geometry; embedded unchanged Batch 01 PNG",
+      "alt": "ai travel feature illustration"
+    },
+    {
+      "id": "feature-currency",
+      "path": "public/illustrations/features/feature-currency.svg",
+      "master": "design-source/masters/batch-05-features/feature-currency.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 1440,
+      "sha256": "9f854c083868ccc487459991e4e8eed7507a5dd9e2bf306391f3873c2688bda4",
+      "source": "Original vector geometry",
+      "alt": "currency travel feature illustration"
+    },
+    {
+      "id": "feature-offline",
+      "path": "public/illustrations/features/feature-offline.svg",
+      "master": "design-source/masters/batch-05-features/feature-offline.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 1824,
+      "sha256": "c86a0668d9b6ab8417d6561363b3b56c02db7ba3e2b1c904fa03b76a124ca299",
+      "source": "Original vector geometry",
+      "alt": "offline travel feature illustration"
+    },
+    {
+      "id": "feature-profile",
+      "path": "public/illustrations/features/feature-profile.svg",
+      "master": "design-source/masters/batch-05-features/feature-profile.svg",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "SVG",
+      "bytes": 1551,
+      "sha256": "c8e9afaebd836ab3a9e2740751bfa1a14ca3fa39ad6a1024d544384b86ca8e28",
+      "source": "Original vector geometry",
+      "alt": "profile travel feature illustration"
+    }
+  ],
+  "dubu_source_sha256": "ce37a748ce551f78ecb60f77b5fb268111cead8c69e950405ba17c8a1d03087e"
+}

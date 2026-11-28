@@ -1,4 +1,16 @@
-# Offline PWA
-Manifest, install icons, service worker with versioned static shell. Explicit user-selected download of itinerary snapshot and booking metadata/PDFs; optional generated guide. IndexedDB keyed by owner/trip/revision; never cache auth tokens, API keys, AI chats or signed URLs. Store bytes, not expiring URLs. No automatic sensitive downloads. Show size estimate, consent, last updated, partial failures, remove controls. Offline read-only, no queued writes or AI. Map tiles not bulk cached; list addresses and external links available but navigation needs network.
+# Offline Strategy (Supabase-Backed PWA)
 
-Cache only static assets via service worker; authenticated API network-only unless explicit offline snapshot workflow. On signout purge owner caches and IndexedDB, notify other tabs; on account switch verify owner before showing. Browser eviction/private mode may remove storage; do not promise persistence or strong local encryption. Warn shared-device risk and inability to revoke a downloaded file remotely. Offline access after prior authenticated download uses local snapshot only; no claim of live session verification. Reconnect offers refresh with revision; no silent overwrite of failed downloads. Test airplane mode, reload, install, iOS Safari/Android Chrome, low quota, interrupted download, signout and account switch.
+- **Primary Database**: Remote Supabase PostgreSQL Cloud database with RLS policies (`auth.uid() = owner_id`).
+- **4th Navigation Tab Revamp**: The 4th tab in navigation is promoted to the **Offline Travel Hub** (`/trips/[tripId]/offline`). Legacy Research collections and saved wishlist data (`research_collections`, `research_items`) are preserved intact in Supabase and IndexedDB for backward data compatibility.
+- **Automatic On-Device Cache**: IndexedDB via Dexie.js (`XmasTripOfflineCacheDB`) automatically caches active trip data, itineraries, packing checklist, bookings, and PDF binary Blobs whenever a trip is opened online.
+- **Offline Travel Hub Capabilities**:
+  - Offline Itinerary viewer with day-by-day activity timelines.
+  - Offline Booking Wallet & PDF Viewer (`PdfViewerModal.tsx`) for tickets and reservations.
+  - Offline Packing Checklist status and progress.
+  - Cache management controls (manual cache refresh, cache purge, last sync timestamp, storage usage).
+  - Rule-based Dubu travel assistant offline responses and chat history view.
+- **Offline Mode Limits & V1 Exclusions**:
+  - Read-only policy: Creation, modification, deletion, target edits, exchange-rate updates, and checkbox writes require internet connectivity.
+  - Pending-mutation queues are excluded from the V1 release and reserved for future protocol phases.
+  - Clear visual indicator (`OfflineIndicator` / `OfflineReadOnlyBanner`) notifies users when in offline mode.
+

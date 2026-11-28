@@ -1,4 +1,20 @@
-# Roadmap
-Phase 0 specification (this kit). Phase 1 foundation: repo, UI tokens, auth, trip isolation. Phase 2 manual core: profile, trip CRUD, budget, bookings/private uploads. Phase 3 AI foundation: BYOK, one chat/trip, tools, proposals, onboarding. Phase 4 AI planning: grounding, citations, research library, extraction, itinerary generation; manual itinerary core precedes AI planning. Phase 5 travel tools: timeline/calendar/map, packing, PDF, offline. Phase 6 release: security, deployment, actual trip setup. Dependencies and gates in prompts/. Prioritize manual itinerary and PDF if schedule tight; never skip isolation/security. No fixed duration promised.
+# Roadmap (Supabase-Backed PWA)
 
-Workflow: one agent owns phase branch; other reviews after commit. Codex suggested for data/auth/security/tests; Cline for UI and prompts, sequentially. Each phase: inspect docs/git → propose file plan → implement vertical slice → migration/test → report actual tests and limitations → commit after review. Do not add unapproved features. Keep decision log current.
+## Core Implementation Phases
+- Phase 1: Foundation (Repo, UI Shell, Google OAuth, Profile/Trips Migrations & RLS)
+- Phase 1.5: Visual Asset Integration (100 approved production assets integrated)
+- Phase 2: Core Planning (Profile fallback, Destinations/Segments, Budget allocation math, Manual FX, Bookings)
+- Phase 3: AI Foundation (BYOK AES-256-GCM encryption, Persistent Chat, Context Builder & Tools, Grouped Proposals)
+- Phase 4: AI Planning & Grounded Research (Grounded research, Citations, PDF Extractions review)
+- Phase 5: Travel Tools (Timeline/Calendar, Packing Checklist, CJK PDF export, Offline Readiness)
+- Phase 6: Release (Production verification & Vercel deployment)
+
+## PWA Enhancement Roadmap
+- PWA Phase 0 — Architecture Reversal & Documentation
+- PWA Phase 1 — Installation & PWA Foundation (`public/manifest.json`, viewport, iOS/Android install prompt)
+- PWA Phase 2 — Offline Application Shell & Asset Caching (`sw.js` pre-caching 100 visual assets)
+- PWA Phase 3 — Automatic Offline Data Caching & In-App Document Viewing (`XmasTripOfflineCacheDB` auto-sync & `PdfViewerModal`)
+- PWA Phase 4 — Offline Read-Only Hardening & Research Module Revamp (Tab 4 promoted to Offline Travel Hub, read-only policy, research schema preserved for legacy compatibility) *(Active / Complete)*
+
+
+

@@ -1,0 +1,3 @@
+# Batch 05 — Feature illustrations
+
+Extract into project root. Ten SVG assets with transparent outer margins, editable vector masters, 512 viewBox. The AI illustration embeds the unmodified Batch 01 happy PNG; the mascot itself is raster, not editable vector. Other illustrations are original manually constructed vector artwork, using the approved palette. No other mascot redraws. Currency artwork uses KRW and MYR, not USD. Use decorative alt="" when redundant with visible labels. All SVGs self-contained, no external links or scripts. Use as images, not untrusted inline markup. SVG AI illustration is larger due to embedded raster; lazy-load where appropriate. Visual approval pending. No Batch 06 work.

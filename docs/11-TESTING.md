@@ -27,4 +27,9 @@ Use Vitest for money, dates, schemas, proposal state, context and citation mappi
 | RES-01 | no Saved item until explicit request; stale refresh available |
 | DEL-01 | account/trip cleanup and retry behavior |
 
-CI target: npm ci, lint, typecheck, unit tests, build; integration/e2e with isolated test config. Test API rate limits, cancellation, malformed SSE and upstream outages. Manual device QA and browser storage checks before release. Measure image weight and responsiveness; no hard performance guarantee until measured.
+Note on Execution: During development, do NOT run full test suites, typechecks, or production builds on every edit. The only active background process is `npm run dev` for local user preview.
+
+## Post-implementation runtime integrity gate
+
+For every implementation, review the changed file(s) and direct dependencies before completion. Confirm that JSX components have valid runtime imports, type-only imports are not used as runtime values, and all referenced identifiers are declared. Confirm removed components have no remaining consumers. For stateful UI, ensure each transition matches its declared type and an intended rendering branch; review every affected conditional-rendering branch, including empty, populated, loading, error, and feature-specific variants where applicable. Review existing VS Code TypeScript diagnostics without running a CLI typecheck. Completion reports must explicitly list scenarios that could not be verified.
+

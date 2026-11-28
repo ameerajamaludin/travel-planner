@@ -1,0 +1,150 @@
+{
+  "batch": "06",
+  "source_archive": "xmas-trip-batch-01-dubu.zip",
+  "assets": [
+    {
+      "id": "empty-trips",
+      "title": "No trips yet",
+      "source_mascot": "dubu-exploring.png",
+      "source_sha256": "7e116d039eed98632766732925ec84ace31c1874eaf770dc7bb363b95adb4371",
+      "master": "design-source/masters/batch-06-states/empty-trips.svg",
+      "path": "public/illustrations/states/empty-trips.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 251464,
+      "sha256": "a44f3666acd552686945d857f3bdc89f36650c55d3250fef28b5463b00258a63",
+      "suggested_copy": "Where to next?",
+      "suggested_action": "Create a Korea trip",
+      "alt": "",
+      "status": "verified_candidate"
+    },
+    {
+      "id": "empty-itinerary",
+      "title": "No itinerary yet",
+      "source_mascot": "dubu-thinking.png",
+      "source_sha256": "d2d2c02dabc7ae651641403f47556581062cb6c8e24540cf8bc4c14b5d1e08b5",
+      "master": "design-source/masters/batch-06-states/empty-itinerary.svg",
+      "path": "public/illustrations/states/empty-itinerary.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 193148,
+      "sha256": "e464be1d79e94786358aa0f917a54a7daf64365c51d6f4ef7fe338733b963b1e",
+      "suggested_copy": "Your adventure starts here.",
+      "suggested_action": "Add an activity or ask Dubu",
+      "alt": "",
+      "status": "verified_candidate"
+    },
+    {
+      "id": "empty-bookings",
+      "title": "No bookings yet",
+      "source_mascot": "dubu-welcome.png",
+      "source_sha256": "90501bb0e56b38d9b17f8f9c7220c3bc2580b3cbb59f436ea3b2644cd9c3f4e8",
+      "master": "design-source/masters/batch-06-states/empty-bookings.svg",
+      "path": "public/illustrations/states/empty-bookings.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 230093,
+      "sha256": "05644e7b25a9f7cff09150df4752c5afe589d5def7edf884ebc7b0525a7afed5",
+      "suggested_copy": "Get your travel tickets ready!",
+      "suggested_action": "Add a booking",
+      "alt": "",
+      "status": "verified_candidate"
+    },
+    {
+      "id": "empty-budget",
+      "title": "No budget yet",
+      "source_mascot": "dubu-thinking.png",
+      "source_sha256": "d2d2c02dabc7ae651641403f47556581062cb6c8e24540cf8bc4c14b5d1e08b5",
+      "master": "design-source/masters/batch-06-states/empty-budget.svg",
+      "path": "public/illustrations/states/empty-budget.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 196391,
+      "sha256": "48c1c2a965d7e7d4edbf2479ded211f7f80e7af150b3198a0ac071846c127d21",
+      "suggested_copy": "Let's plan your travel money.",
+      "suggested_action": "Set a budget",
+      "alt": "",
+      "status": "verified_candidate"
+    },
+    {
+      "id": "empty-packing",
+      "title": "No packing items yet",
+      "source_mascot": "dubu-with-luggage.png",
+      "source_sha256": "e70d72dfbde55889a11b9f62f924e163a606b74fda6cd9b5a34669e0d4cd2eb3",
+      "master": "design-source/masters/batch-06-states/empty-packing.svg",
+      "path": "public/illustrations/states/empty-packing.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 79733,
+      "sha256": "1b947b8be4f32c851cc7d28ea922c665a682d0ebe0c94b3753696963ffa92566",
+      "suggested_copy": "Ready, set, pack!",
+      "suggested_action": "Add a packing item",
+      "alt": "",
+      "status": "verified_candidate"
+    },
+    {
+      "id": "empty-research",
+      "title": "Nothing saved yet",
+      "source_mascot": "dubu-exploring.png",
+      "source_sha256": "7e116d039eed98632766732925ec84ace31c1874eaf770dc7bb363b95adb4371",
+      "master": "design-source/masters/batch-06-states/empty-research.svg",
+      "path": "public/illustrations/states/empty-research.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 248166,
+      "sha256": "3c587f34ce1451d8caab7f2c6fb9a0023821308e687660b6e2a1bef8a114bcba",
+      "suggested_copy": "Save a little inspiration.",
+      "suggested_action": "Save a link or recommendation",
+      "alt": "",
+      "status": "verified_candidate"
+    },
+    {
+      "id": "error-connection",
+      "title": "Connection unavailable",
+      "source_mascot": "dubu-offline.png",
+      "source_sha256": "d29639072f074738b5f853c910b4237ca5c7a8a5eaa3e3f7a053c5b79efb6697",
+      "master": "design-source/masters/batch-06-states/error-connection.svg",
+      "path": "public/illustrations/states/error-connection.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 296783,
+      "sha256": "65dfecb7ef373f620175ac01ea63431816389f73f4ec59f32c6e30428699db47",
+      "suggested_copy": "We lost our connection.",
+      "suggested_action": "Try again or open offline downloads",
+      "alt": "",
+      "status": "verified_candidate"
+    },
+    {
+      "id": "error-ai",
+      "title": "AI request failed",
+      "source_mascot": "dubu-thinking.png",
+      "source_sha256": "d2d2c02dabc7ae651641403f47556581062cb6c8e24540cf8bc4c14b5d1e08b5",
+      "master": "design-source/masters/batch-06-states/error-ai.svg",
+      "path": "public/illustrations/states/error-ai.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 196285,
+      "sha256": "08d630c10b787d423939e68405dc95ed450d7b240d42283aa17a8e1efd7b2e86",
+      "suggested_copy": "Dubu needs a little help.",
+      "suggested_action": "Retry or check AI settings",
+      "alt": "",
+      "status": "verified_candidate"
+    }
+  ]
+}

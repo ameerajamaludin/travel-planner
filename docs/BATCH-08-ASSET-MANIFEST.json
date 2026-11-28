@@ -1,0 +1,690 @@
+{
+  "batch": "08",
+  "status": "packaged",
+  "assets": [
+    {
+      "id": "sheet-01-bear-waving",
+      "path": "public/decorations/stickers/sheet-01-bear-waving.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        24,
+        10,
+        351,
+        316
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 249016,
+      "sha256": "a4cc31534fd7930a55063b1993cd9d98dfb8e9f805508bf5ede33daa6e238721",
+      "provenance": "AI-generated sheet extraction; bear designs are decorative alternatives, not canonical Dubu",
+      "alt": "bear waving"
+    },
+    {
+      "id": "sheet-01-bear-map",
+      "path": "public/decorations/stickers/sheet-01-bear-map.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        369,
+        13,
+        661,
+        311
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 281148,
+      "sha256": "1f3a82067d1225454e429414168178da2e37dee9603d5cfd7f87045c9ef83256",
+      "provenance": "AI-generated sheet extraction; bear designs are decorative alternatives, not canonical Dubu",
+      "alt": "bear map"
+    },
+    {
+      "id": "sheet-01-bear-cocoa",
+      "path": "public/decorations/stickers/sheet-01-bear-cocoa.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        670,
+        14,
+        926,
+        306
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 238320,
+      "sha256": "b527868bdc4d624c1fdd223031460daee3d5c3be5c7bd6293ef13fcf6f862112",
+      "provenance": "AI-generated sheet extraction; bear designs are decorative alternatives, not canonical Dubu",
+      "alt": "bear cocoa"
+    },
+    {
+      "id": "sheet-01-bear-snowman",
+      "path": "public/decorations/stickers/sheet-01-bear-snowman.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        901,
+        18,
+        1137,
+        307
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 228151,
+      "sha256": "c8ac95cb309e872e3fb4d231845afd9e44655c74911b05ba1eee35784f4bc8dd",
+      "provenance": "AI-generated sheet extraction; bear designs are decorative alternatives, not canonical Dubu",
+      "alt": "bear snowman"
+    },
+    {
+      "id": "sheet-01-palace",
+      "path": "public/decorations/stickers/sheet-01-palace.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        1135,
+        28,
+        1522,
+        283
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 240837,
+      "sha256": "fa4ca58c38932b74a5d98e43917142016a274b8f9acc2e56f56509513b656615",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "palace"
+    },
+    {
+      "id": "sheet-01-seoul-tower",
+      "path": "public/decorations/stickers/sheet-01-seoul-tower.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        9,
+        297,
+        314,
+        568
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 273189,
+      "sha256": "fa3af9126a72dcf7dbc14daf4fd15c086743b414d64f18ce904ab19be08f8097",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "seoul tower"
+    },
+    {
+      "id": "sheet-01-gondola",
+      "path": "public/decorations/stickers/sheet-01-gondola.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        322,
+        307,
+        619,
+        570
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 280758,
+      "sha256": "43b808b5859f8e1d52c7cda3430cc457da9bad3697a886ce74e7be782cc04de9",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "gondola"
+    },
+    {
+      "id": "sheet-01-korean-food",
+      "path": "public/decorations/stickers/sheet-01-korean-food.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        611,
+        312,
+        914,
+        577
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 275594,
+      "sha256": "890e765f7ad452ba5c04c307a4c1493807ee86cf268d55759af72c49a6f0d495",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "korean food"
+    },
+    {
+      "id": "sheet-01-cafe",
+      "path": "public/decorations/stickers/sheet-01-cafe.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        897,
+        315,
+        1222,
+        564
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 275273,
+      "sha256": "48b8bd70985d3177d4b7129aea68bd1cf421df98348fddc3473123acddab83fc",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "cafe"
+    },
+    {
+      "id": "sheet-01-skincare",
+      "path": "public/decorations/stickers/sheet-01-skincare.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        1229,
+        297,
+        1528,
+        576
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 263100,
+      "sha256": "f60a6524432e3f1bf744298a92268c6a3d70a9f1f9e182f4764e1106f78ad67a",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "skincare"
+    },
+    {
+      "id": "sheet-01-shopping-gift",
+      "path": "public/decorations/stickers/sheet-01-shopping-gift.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        19,
+        560,
+        374,
+        804
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 211604,
+      "sha256": "e621fec4f11d60274348ef42216525d7d07885f2966fd412dd81bf2c5c27e0ca",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "shopping gift"
+    },
+    {
+      "id": "sheet-01-winter-accessories",
+      "path": "public/decorations/stickers/sheet-01-winter-accessories.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        399,
+        554,
+        797,
+        813
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 229539,
+      "sha256": "9cc94a51dbf8ede493aa8084950efa3f3cd2d0146ea9751b00fb3e886696d309",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "winter accessories"
+    },
+    {
+      "id": "sheet-01-luggage-backpack",
+      "path": "public/decorations/stickers/sheet-01-luggage-backpack.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        820,
+        566,
+        1212,
+        801
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 196181,
+      "sha256": "44e1e086eae9ba58ce99c21deba3884a9ed49fecd129548bee7b059682891ebf",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "luggage backpack"
+    },
+    {
+      "id": "sheet-01-calendar",
+      "path": "public/decorations/stickers/sheet-01-calendar.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        1219,
+        582,
+        1522,
+        796
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 199183,
+      "sha256": "6453eb9511b0a4346e3ed210cdb843a37e7ba47bde09b98df5d405eb43382a0f",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "calendar"
+    },
+    {
+      "id": "sheet-01-travel-map",
+      "path": "public/decorations/stickers/sheet-01-travel-map.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        40,
+        804,
+        391,
+        1002
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 174982,
+      "sha256": "ad78cb7c7571e3e8ab85b20c743f46da23318c04e493555b1a82021afe14c690",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "travel map"
+    },
+    {
+      "id": "sheet-01-camera",
+      "path": "public/decorations/stickers/sheet-01-camera.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        402,
+        799,
+        753,
+        1006
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 181516,
+      "sha256": "c35a3eb728dd9afea394e0f593bf646e2776a45fb35dd5e4907b9b790d83ad25",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "camera"
+    },
+    {
+      "id": "sheet-01-polaroids",
+      "path": "public/decorations/stickers/sheet-01-polaroids.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        801,
+        798,
+        1150,
+        1008
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 171558,
+      "sha256": "8b38ffa6dd386ab1105fae931b9bcf05df60744762d73f67d15a03a7c5442fbc",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "polaroids"
+    },
+    {
+      "id": "sheet-01-snow-globe",
+      "path": "public/decorations/stickers/sheet-01-snow-globe.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-01.png",
+      "source_crop": [
+        1203,
+        784,
+        1455,
+        1014
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 268888,
+      "sha256": "890b4214326402150ab7137041efc277ac25ead4965edd921c88462315f54c85",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "snow globe"
+    },
+    {
+      "id": "sheet-02-bear-wink",
+      "path": "public/decorations/stickers/sheet-02-bear-wink.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        18,
+        68,
+        293,
+        360
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 200708,
+      "sha256": "0b4078d0c8e10c575b5ec8410ca9abe466738da3d43807679e96e1b04bfd23a7",
+      "provenance": "AI-generated sheet extraction; bear designs are decorative alternatives, not canonical Dubu",
+      "alt": "bear wink"
+    },
+    {
+      "id": "sheet-02-bear-thinking",
+      "path": "public/decorations/stickers/sheet-02-bear-thinking.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        300,
+        71,
+        521,
+        369
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 168741,
+      "sha256": "edff3145439eba9dfc67e3a52eb7220cffd22587b706e38f981a4716c0613d3b",
+      "provenance": "AI-generated sheet extraction; bear designs are decorative alternatives, not canonical Dubu",
+      "alt": "bear thinking"
+    },
+    {
+      "id": "sheet-02-bear-exploring",
+      "path": "public/decorations/stickers/sheet-02-bear-exploring.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        527,
+        67,
+        761,
+        367
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 203086,
+      "sha256": "53013296a95d132a12386d6ec81814d2ee0cdb11fa98dd44bda4e74842010126",
+      "provenance": "AI-generated sheet extraction; bear designs are decorative alternatives, not canonical Dubu",
+      "alt": "bear exploring"
+    },
+    {
+      "id": "sheet-02-bear-sleeping",
+      "path": "public/decorations/stickers/sheet-02-bear-sleeping.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        770,
+        74,
+        1047,
+        360
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 230044,
+      "sha256": "3ee91f08b4cf7580dd3806503bd8f64ee6b6f183ef1689647e58c299872d21c1",
+      "provenance": "AI-generated sheet extraction; bear designs are decorative alternatives, not canonical Dubu",
+      "alt": "bear sleeping"
+    },
+    {
+      "id": "sheet-02-snowman",
+      "path": "public/decorations/stickers/sheet-02-snowman.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        1041,
+        63,
+        1261,
+        357
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 171511,
+      "sha256": "59e38205a35181625e957c00997425718c2b877a2375ad16b22243f8f88c947e",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "snowman"
+    },
+    {
+      "id": "sheet-02-gondola",
+      "path": "public/decorations/stickers/sheet-02-gondola.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        1246,
+        68,
+        1526,
+        367
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 215538,
+      "sha256": "4e12d44239f864db21f797abdfc7f8c8cc2b961aa2a0cc1a7baa3aa1ac58dc6f",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "gondola"
+    },
+    {
+      "id": "sheet-02-palace",
+      "path": "public/decorations/stickers/sheet-02-palace.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        9,
+        408,
+        306,
+        671
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 266524,
+      "sha256": "2cbdd60a3c4ff9a93de6b6fb6a18e388cece7ce2596497ac56be778eeff24e16",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "palace"
+    },
+    {
+      "id": "sheet-02-seoul-tower",
+      "path": "public/decorations/stickers/sheet-02-seoul-tower.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        292,
+        382,
+        562,
+        672
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 194983,
+      "sha256": "14704a670461ae1499e54efdaff38c0f995a85aae0b87bb7ebb78dc15c0edd44",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "seoul tower"
+    },
+    {
+      "id": "sheet-02-bibimbap",
+      "path": "public/decorations/stickers/sheet-02-bibimbap.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        529,
+        414,
+        802,
+        649
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 252232,
+      "sha256": "cc20be5d0a895ce6a340244c5e16216600928d251d1994a585d21318cb49bce7",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "bibimbap"
+    },
+    {
+      "id": "sheet-02-cake-latte",
+      "path": "public/decorations/stickers/sheet-02-cake-latte.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        774,
+        398,
+        1049,
+        673
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 238066,
+      "sha256": "5da8e4cdb1cde7460b664eacf6d2dacdba49fe5a9bed0a69d1533a96af9412b3",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "cake latte"
+    },
+    {
+      "id": "sheet-02-skincare",
+      "path": "public/decorations/stickers/sheet-02-skincare.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        1037,
+        412,
+        1274,
+        659
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 213244,
+      "sha256": "bd6e41f17fd256b1c5ca1784fb84854e539054606eb1e7005dce49a5338d3d2c",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "skincare"
+    },
+    {
+      "id": "sheet-02-shopping-bags",
+      "path": "public/decorations/stickers/sheet-02-shopping-bags.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        1263,
+        398,
+        1526,
+        672
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 238337,
+      "sha256": "66ca465e64d0631ee41b88daec69de849f31622ed5d18a1dbec68c15a973945b",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "shopping bags"
+    },
+    {
+      "id": "sheet-02-winter-coat",
+      "path": "public/decorations/stickers/sheet-02-winter-coat.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        9,
+        699,
+        292,
+        990
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 259599,
+      "sha256": "343d0985047a8189538da961862899e1d5f7923b988019c284f8ea7f458bf0d9",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "winter coat"
+    },
+    {
+      "id": "sheet-02-luggage-passport",
+      "path": "public/decorations/stickers/sheet-02-luggage-passport.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        289,
+        702,
+        521,
+        985
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 220072,
+      "sha256": "7c554fbb6dfe1e4e3e8e6ef008515f58ff089c86c01a111baba3ec258be86183",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "luggage passport"
+    },
+    {
+      "id": "sheet-02-itinerary",
+      "path": "public/decorations/stickers/sheet-02-itinerary.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        521,
+        704,
+        777,
+        986
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 224085,
+      "sha256": "4d37c5a22985f3f9924be83aa4a456bd484a2b6eac45ed31cace4a60b37e0d88",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "itinerary"
+    },
+    {
+      "id": "sheet-02-camera",
+      "path": "public/decorations/stickers/sheet-02-camera.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        761,
+        712,
+        1011,
+        987
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 217079,
+      "sha256": "6955300a0bda10c74e49d23584fe2d55d045b834bcdcd38a0f60cc3d4b52f6b7",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "camera"
+    },
+    {
+      "id": "sheet-02-christmas-tree",
+      "path": "public/decorations/stickers/sheet-02-christmas-tree.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        993,
+        679,
+        1258,
+        992
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 203964,
+      "sha256": "f2ee68f7fdeddaaa1f0ca42ee779b773cb23e85c05e4871df0d154c237b806b5",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "christmas tree"
+    },
+    {
+      "id": "sheet-02-ramyeon",
+      "path": "public/decorations/stickers/sheet-02-ramyeon.png",
+      "source": "design-source/masters/batch-08-stickers/sheet-02.png",
+      "source_crop": [
+        1253,
+        700,
+        1525,
+        982
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 249496,
+      "sha256": "f5ea615e09f00885423b348d31d4917b51969e5e4b8d8ee07e82c3f79c83d50a",
+      "provenance": "AI-generated sheet extraction",
+      "alt": "ramyeon"
+    }
+  ]
+}

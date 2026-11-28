@@ -28,8 +28,8 @@ Base `/api/v1`; authenticated session cookie; same-origin mutation protection; J
 | POST T/itinerary/reorder | ordered IDs, revision → updated order |
 | GET/POST T/packing/categories; PATCH/DELETE .../{id} | name/order → record |
 | GET/POST T/packing/items; PATCH/DELETE .../{id} | title,quantity,packed,links → record |
-| GET/POST T/research/collections; PATCH/DELETE .../{id} | name/order → record |
-| GET/POST T/research/items; PATCH/DELETE .../{id} | explicit save, source IDs or URL/notes → item |
+| GET/POST T/research/collections; PATCH/DELETE .../{id} | name/order → record (legacy endpoint preserved) |
+| GET/POST T/research/items; PATCH/DELETE .../{id} | explicit save, source IDs or URL/notes → item (legacy endpoint preserved) |
 | POST T/research/refresh | item/run ID, mode → new evidence, no silent domain changes |
 | GET T/chat | paginated messages + pending actions |
 | POST T/chat | message, mode, clientRequestId → SSE events |

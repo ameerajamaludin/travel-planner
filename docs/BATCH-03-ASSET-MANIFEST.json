@@ -1,0 +1,462 @@
+{
+  "batch": "03",
+  "status": "complete",
+  "planned_scenes": 12,
+  "verified_standalone_sources": 12,
+  "variant_dimensions": {
+    "mobile": [
+      1080,
+      1440
+    ],
+    "desktop": [
+      1920,
+      1080
+    ]
+  },
+  "assets": [
+    {
+      "id": "seoul-winter-skyline",
+      "title": "Seoul winter skyline",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/seoul-winter-skyline.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Home / Seoul trip hero",
+      "note": "Decorative Seoul-inspired skyline artwork with tower view.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/seoul-winter-skyline.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 341400,
+          "quality": 84,
+          "sha256": "f7e6a737a6c750e4479509b56d834c92545d8d7e41a584064102a7bfa7fb0aa7"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/seoul-winter-skyline.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 304720,
+          "quality": 86,
+          "sha256": "ae9b38f5acef3f8bb3f9f4c40aaf29077a63e3cadb8190eabb7e0a4dbeb253e1"
+        }
+      ]
+    },
+    {
+      "id": "pyeongchang-snow-forest",
+      "title": "Pyeongchang snow forest",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/pyeongchang-snow-forest.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Mountain trip and snow activities",
+      "note": "Snowy forest and mountain mood artwork.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/pyeongchang-snow-forest.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 253604,
+          "quality": 84,
+          "sha256": "edca8ba4fc8ceb5dfe7027ba40eeca907273c4ef6d46aa6f3a428eb51a3a33a5"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/pyeongchang-snow-forest.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 284724,
+          "quality": 86,
+          "sha256": "877e0318398d30112a2967d9d8fda1667bf7efbf395a591d0d86d3c99ef00c6e"
+        }
+      ]
+    },
+    {
+      "id": "gyeongbokgung-winter",
+      "title": "Gyeongbokgung in winter",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/gyeongbokgung-winter.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Culture and history",
+      "note": "Traditional palace courtyard at lavender dusk.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/gyeongbokgung-winter.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 256502,
+          "quality": 84,
+          "sha256": "d1e328790728e4a55c1b7c0511fe9f698a8a39dc31e023a556d0e0224f529c97"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/gyeongbokgung-winter.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 274758,
+          "quality": 86,
+          "sha256": "a1ea61a12ed1bad665f9d704168b2f293535e373e03b30bd7dfc2a5159df5706"
+        }
+      ]
+    },
+    {
+      "id": "seoul-christmas-lights",
+      "title": "Seoul Christmas lights",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/seoul-christmas-lights.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Festive itinerary and home",
+      "note": "Snowy festive street with Christmas lights.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/seoul-christmas-lights.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 263674,
+          "quality": 84,
+          "sha256": "c2e3b759a6a0d888f3465edb7fa70a5a7924ea2dbf021e9113e844d9eaa56271"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/seoul-christmas-lights.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 254164,
+          "quality": 86,
+          "sha256": "6eafaca6f0a789b1ad16509760e2ea1946b9127a724c22f42f138ea08f30dd26"
+        }
+      ]
+    },
+    {
+      "id": "bukchon-snowy-hanok",
+      "title": "Snowy hanok village",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/bukchon-snowy-hanok.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Traditional architecture; Bukchon-inspired, not verified",
+      "note": "Hanok neighborhood winter ambience.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/bukchon-snowy-hanok.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 268318,
+          "quality": 84,
+          "sha256": "0ac99a7bd4b5eadcc956864464778d27a686578b25a6e8f7536f5251489bb783"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/bukchon-snowy-hanok.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 364792,
+          "quality": 86,
+          "sha256": "ff166386ae41201feb7ff09194b7d850488555f961d05e6911f7978737c1db6c"
+        }
+      ]
+    },
+    {
+      "id": "cozy-korean-cafe",
+      "title": "Cosy Korean cafe",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/cozy-korean-cafe.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Cafe research and cozy content surfaces",
+      "note": "Warm indoor cafe view with winter exterior scene.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/cozy-korean-cafe.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 174344,
+          "quality": 84,
+          "sha256": "57aba1edf2e2120eaba97900a6a88853b77ec5379973f9b2f8cc326460cc0cac"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/cozy-korean-cafe.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 161570,
+          "quality": 86,
+          "sha256": "8908a64451a82c4c8a4f7fc001470870c7ee8a3b381e2c113610fc9d3ef38c7b"
+        }
+      ]
+    },
+    {
+      "id": "winter-shopping-street",
+      "title": "Winter shopping street",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/winter-shopping-street.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Shopping research",
+      "note": "Snowy promenade with shops and warm lights.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/winter-shopping-street.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 331568,
+          "quality": 84,
+          "sha256": "ff19295c838251392967c872c5a54bf009fb2fef8a6f12c36c7907162066cae6"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/winter-shopping-street.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 381472,
+          "quality": 86,
+          "sha256": "c3809368d8b2596c21380363f3b635756492cb3247c97b455020a66e440dbb77"
+        }
+      ]
+    },
+    {
+      "id": "snow-resort-mountains",
+      "title": "Snow resort mountains",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/snow-resort-mountains.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Snow activities",
+      "note": "Ski resort landscape with gondolas.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/snow-resort-mountains.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 208830,
+          "quality": 84,
+          "sha256": "3942d48a2f8fe28f2e605abe42bc5becf4aee3199c3a6ec743a314afb45aeb4c"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/snow-resort-mountains.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 201192,
+          "quality": 86,
+          "sha256": "1041a470326a5d6355f839146052d7b780b8c61f317dcedf819628189ccd9053"
+        }
+      ]
+    },
+    {
+      "id": "seoul-winter-night",
+      "title": "Seoul winter blue hour",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/seoul-winter-night.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Evening theme; blue hour rather than full night",
+      "note": "Seoul city view at snowy blue hour.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/seoul-winter-night.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 184616,
+          "quality": 84,
+          "sha256": "ba29f075843ca237241e2e83ef32dbd7317f3efca652094406dd4288665e0512"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/seoul-winter-night.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 123010,
+          "quality": 86,
+          "sha256": "719421e0d7a099921ddc519d5f1b8ab9765e8639381057646a78d7cb235fa6de"
+        }
+      ]
+    },
+    {
+      "id": "korea-train-window",
+      "title": "Korea train window",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/korea-train-window.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Transport and itinerary",
+      "note": "Passenger-seat train view across snowy landscape.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/korea-train-window.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 171878,
+          "quality": 84,
+          "sha256": "e8b7f8451373a166da333e266922c2b5e820603de73b76bc529d6b7c684c6406"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/korea-train-window.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 228270,
+          "quality": 86,
+          "sha256": "ff6c1fc9434cb3d1d9f12dee334fad87fd3ee8b0520d3eea511dab61ea638d14"
+        }
+      ]
+    },
+    {
+      "id": "winter-sunset",
+      "title": "Winter sunset",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/winter-sunset.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "General winter hero",
+      "note": "Lavender-pink sunset over snow-covered mountains.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/winter-sunset.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 247578,
+          "quality": 84,
+          "sha256": "d81c5db20be26960ace0937605126ffc1df97e5409e8c61daab19624b0c92fc4"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/winter-sunset.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 346552,
+          "quality": 86,
+          "sha256": "557e49f58f16da9a0483794e9fdd620f3859bb03f21eae0722dcd0cde6c51d01"
+        }
+      ]
+    },
+    {
+      "id": "winter-clouds",
+      "title": "Winter clouds",
+      "status": "verified_complete",
+      "source": "design-source/masters/batch-03-backgrounds/winter-clouds.png",
+      "source_dimensions": [
+        1086,
+        1448
+      ],
+      "provenance": "AI-generated decorative artwork; not verified destination photography",
+      "usage": "Subtle chat or empty-state background",
+      "note": "Sea of clouds over snowy mountain ridges.",
+      "variants": [
+        {
+          "kind": "mobile",
+          "path": "public/images/winter/mobile/winter-clouds.webp",
+          "dimensions": [
+            1080,
+            1440
+          ],
+          "bytes": 135914,
+          "quality": 84,
+          "sha256": "c5194e09029f282c78a2f8c06e7c1ba550a2899e9ce16f32fb23aa21e35acb38"
+        },
+        {
+          "kind": "desktop",
+          "path": "public/images/winter/desktop/winter-clouds.webp",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 97630,
+          "quality": 86,
+          "sha256": "4330158ab304260ce67cd1df0706aa167c964c5740c9bf8f17568340402151f4"
+        }
+      ]
+    }
+  ]
+}

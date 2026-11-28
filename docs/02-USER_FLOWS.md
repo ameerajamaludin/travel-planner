@@ -13,4 +13,4 @@
 | Offline | Home → offline centre → choose items → download → verify available → view offline | Partial download shown; retry online; remove cache |
 | Delete | Settings/trip menu → explain effect → explicit confirm → server cleanup | Retry interrupted cleanup; never report false success |
 
-Navigation: Home / Plan / Budget / Saved / Dubu. Home links Bookings, Packing, Details, Offline. Top-right account settings/trips. Desktop sidebar, optional collapsible Dubu panel. Browser back and deep links work. Warn on unsaved forms; preserve drafts on transient failures.
+Navigation: Home / Plan / Budget / Offline / Dubu. Home links Bookings, Packing, Details, Offline. Top-right account settings/trips. Desktop sidebar, optional collapsible Dubu panel. Browser back and deep links work. Warn on unsaved forms; preserve drafts on transient failures.

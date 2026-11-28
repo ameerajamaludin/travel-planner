@@ -1,0 +1,86 @@
+[
+  {
+    "path": "public/brand/brand-symbol.svg",
+    "usage": "Mascot brand mark",
+    "bytes": 1010,
+    "provenance": "Derived from Batch 01 vector avatar; outlined Lato Bold wordmark where applicable",
+    "viewBox": "0 0 146 146"
+  },
+  {
+    "path": "public/brand/logo-horizontal.svg",
+    "usage": "Desktop header",
+    "provenance": "Canonical Batch 01 Dubu symbol with live Wunderlust SVG wordmark using Outfit / Plus Jakarta Sans fallback",
+    "viewBox": "0 0 520 150"
+  },
+  {
+    "path": "public/brand/logo-reversed.svg",
+    "usage": "Dark photo overlay; use dark scrim",
+    "provenance": "Canonical Batch 01 Dubu symbol with live white Wunderlust SVG wordmark using Outfit / Plus Jakarta Sans fallback",
+    "viewBox": "0 0 520 150"
+  },
+  {
+    "path": "public/brand/logo-stacked.svg",
+    "usage": "Landing and onboarding",
+    "provenance": "Canonical Batch 01 Dubu symbol with live Wunderlust SVG wordmark using Outfit / Plus Jakarta Sans fallback",
+    "viewBox": "0 0 360 280"
+  },
+  {
+    "path": "public/brand/welcome-cover.webp",
+    "usage": "Portrait login hero; place live text in upper sky",
+    "bytes": 69750,
+    "provenance": "Original generated decorative illustration",
+    "width": 1080,
+    "height": 1440,
+    "mode": "RGB"
+  },
+  {
+    "path": "public/brand/wordmark.svg",
+    "usage": "Compact navigation",
+    "bytes": 4803,
+    "provenance": "Derived from Batch 01 vector avatar; outlined Lato Bold wordmark where applicable",
+    "viewBox": "0 0 360 100"
+  },
+  {
+    "path": "public/icons/apple-touch-icon.png",
+    "usage": "Apple home screen",
+    "bytes": 5565,
+    "provenance": "Derived from Batch 01 vector avatar; outlined Lato Bold wordmark where applicable",
+    "width": 180,
+    "height": 180,
+    "mode": "RGB"
+  },
+  {
+    "path": "public/icons/favicon.svg",
+    "usage": "Browser favicon",
+    "bytes": 1131,
+    "provenance": "Derived from Batch 01 vector avatar; outlined Lato Bold wordmark where applicable",
+    "viewBox": "0 0 512 512"
+  },
+  {
+    "path": "public/icons/icon-192.png",
+    "usage": "PWA manifest any",
+    "bytes": 7793,
+    "provenance": "Derived from Batch 01 vector avatar; outlined Lato Bold wordmark where applicable",
+    "width": 192,
+    "height": 192,
+    "mode": "RGBA"
+  },
+  {
+    "path": "public/icons/icon-512.png",
+    "usage": "PWA manifest any",
+    "bytes": 22131,
+    "provenance": "Derived from Batch 01 vector avatar; outlined Lato Bold wordmark where applicable",
+    "width": 512,
+    "height": 512,
+    "mode": "RGBA"
+  },
+  {
+    "path": "public/icons/icon-maskable-512.png",
+    "usage": "PWA manifest maskable",
+    "bytes": 12803,
+    "provenance": "Derived from Batch 01 vector avatar; outlined Lato Bold wordmark where applicable",
+    "width": 512,
+    "height": 512,
+    "mode": "RGB"
+  }
+]

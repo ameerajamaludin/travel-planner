@@ -2,6 +2,9 @@ node_modules/
 .next/
 .vercel/
 .env*
+.out/
+coverage/
+*.tsbuildinfo
 !.env.example
 private/
 *.local.json
@@ -10,3 +13,6 @@ playwright-report/
 test-results/
 *.log
 .DS_Store
+
+supabase/.temp/
+supabase/.branches/

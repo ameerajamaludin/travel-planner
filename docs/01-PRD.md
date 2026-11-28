@@ -3,29 +3,30 @@ Priority: all P0 below are MVP; P1 polish may follow functional gates before rel
 
 | ID | Requirement | Acceptance |
 |---|---|---|
-| AUTH-01 | Google OAuth, any Google account | Sign in/out; protected routes; users isolated |
-| PROF-01 | AI conversational onboarding; manual fallback | Review/confirm optional demographics, preferences and trip draft; skip unknowns |
-| TRIP-01 | Multiple Korea trips | Create/edit/archive/delete; switch active trip; destinations and segments CRUD; no cross-trip writes |
-| BUD-01 | Allocation only | Category and sub-item CRUD/reorder; prepaid baseline separate; totals and overage shown |
-| BUD-02 | Manual currency rate | MYR/KRW and other base currency as selected; positive rate, original amounts preserved |
-| BOOK-01 | Booking wallet | Manual CRUD; private PDF upload, download, delete; flight/hotel/transport/tour/other |
-| BOOK-02 | AI PDF extraction | Draft with unknowns null; review before saving; no payment inferred |
+| AUTH-01 | Instant Access (No Mandatory Auth) | App launches directly to local trip manager; Google OAuth optional/removed |
+| PROF-01 | Profile Onboarding & Local Preferences | Review/confirm optional demographics, preferences and trip draft in local storage |
+| TRIP-01 | Multiple Korea Trips | Create/edit/archive/delete; switch active trip in Dexie.js store; destinations & segments CRUD |
+| BUD-01 | Allocation Budget Engine | Online category/item management; separate Baseline prepaid and Additional funding buckets; category allocation is the greater of target and known item total; Cost allocation, allocated amount, left/over allocated amount, planned total and category overages are derived with integer minor-unit arithmetic |
+| BUD-02 | Manual MYR/KRW Rate & Amount Controls | Save a positive KRW-per-MYR rate online; shared Itinerary `CurrencyAmountSlider` keeps slider/input synchronized, toggles RM/₩ display without changing the persisted MYR value, and auto-saves valid Budget pool/category targets after 500 ms or on control commit |
+| BOOK-01 | Booking Wallet & PDF Storage | Manual CRUD; private PDF document binary Blobs stored locally in IndexedDB |
+| BOOK-02 | AI PDF Extraction Review | Draft extractions with null unknowns; review before confirming to booking wallet |
 | ITIN-01 | Itinerary CRUD | Timeline/calendar/map synchronized; dates, time zones, costs, sources, notes, booking links |
-| ITIN-02 | AI planning | Propose realistic itinerary, conflicts and alternatives; grouped approval |
-| PDF-01 | Professional PDF | Select sections, readable Korean, print-friendly; omit sensitive refs by default |
-| PACK-01 | Packing | Grouped checklist, quantities, priorities, progress, optional budget link |
-| RES-01 | Saved research | Collections/list, URL/notes, explicit save only, convert to activity/budget/packing via review |
-| AI-01 | BYOK | Test, replace, remove key; compatible model selector; manual app works without key |
-| AI-02 | Persistent chat | One per trip, rolling summary, recent context, streaming or graceful fallback |
-| AI-03 | Grounded research | Auto/Quick/Deep; three languages when relevant; English response, inline/expandable citations |
-| AI-04 | Approval | Grouped proposals, stale check, transaction, idempotency, reject, reversible undo where safe |
-| AI-05 | Usage | Personal token/call stats, estimated costs only with valid pricing; no admin dashboard |
-| OFF-01 | Offline | Explicit itinerary and booking downloads; view only; cache purge on signout |
-| UI-01 | Playful winter mobile | 320px+, five tabs, Dubu, image backgrounds, accessible motion |
-| PRIV-01 | Private data | RLS, encrypted key, private PDFs, deletion, consent before AI document processing |
+| ITIN-02 | AI Planning Proposals | Propose realistic itinerary, conflicts and alternatives; grouped approval |
+| PDF-01 | Professional CJK PDF Export | Select sections, readable Korean (`Noto Sans KR`), print-friendly; omit sensitive refs by default |
+| PACK-01 | Packing Checklist | Grouped checklist, quantities, priorities, progress bar, optional budget link |
+| RES-01 | Saved Research Wishlist | Collections/list, URL/notes, explicit save only; table & API schemas retained for data backward compatibility while Tab 4 navigation is revamped to Offline Hub |
+| AI-01 | BYOK Key Storage | Encrypted local storage; model selector; manual app works 100% without key |
+| AI-02 | Persistent Chat | One chat per trip, rolling summary, recent context, online Gemini SSE or offline rule-based response |
+| AI-03 | Grounded Research | Auto/Quick/Deep modes online; English response with citations; graceful offline notice |
+| AI-04 | Grouped Proposals | Grouped proposals, stale revision check, atomic transaction, idempotency, reject |
+| AI-05 | Personal AI Usage Stats | Measured token/call stats in local IndexedDB |
+| OFF-01 | Offline Travel Hub | Promoted 4th navigation tab (`/trips/[tripId]/offline`); pre-cached app shell and assets; renders cached itinerary, tickets/PDF blobs, packing checklist offline; cache sync & maintenance controls |
+| UI-01 | Playful Winter Mobile Shell | 320px+, five tabs (`Home`, `Plan`, `Budget`, `Offline`, `Dubu`), Dubu bear mascot, 100 production visual assets, accessible motion |
+| PRIV-01 | Local Data Security | On-device IndexedDB storage isolation, encrypted BYOK keys, optional password-protected .zip backups |
 
 ## Domain rules
-Trip dates editable; Korea destinations only, international inbound/outbound segments allowed. Profile: nationality, optional age range/gender/religion, dietary restrictions, allergies, language, transport, pace, interests, spending style, daily schedule. Trip overrides profile preferences. Dates can be incomplete in drafts. Avoid coercive demographic questions.
-Budget default categories: prepaid flights, prepaid accommodation, pre-trip winter purchases, Korea domestic transport, Korea food/drinks, attractions/activities, shopping/souvenirs, travel buffer. Categories editable. Track planned/confirmed estimates and payment state separately. Baseline prepaid amounts excluded from additional funding; later payments against additional funds remain charged against that funding (no actual transaction ledger). Unknown cost remains null and totals labeled incomplete. One authoritative cost item per expense concept. Category targets vs detailed item allocations: show unassigned category remainder; do not sum targets and items twice.
-Bookings include international flights, accommodation, rail/bus, tours, attractions, connectivity, insurance, custom. PDF extraction optional. No actual booking execution.
-Non-goals: social scraping, private groups, live FX, full offline editing, live route optimization, admin dashboard, global destinations, collaborative sharing.
+Trip dates editable; Korea destinations only, international inbound/outbound segments allowed.
+Budget: Persist amounts as integer base-currency minor units. A category allocation is `max(target, known item total)` when a target exists, otherwise the known item total. Baseline prepaid is excluded from Cost allocation consumption. Additional allocated = sum of Additional category allocations; Left to allocate = Cost allocation − Additional allocated; Total planned = Baseline prepaid + Additional allocated. Negative Left to allocate is allowed and shown as an over-allocation warning. Budget writes require connectivity; no completed offline Budget mutation queue is claimed.
+Bookings: Store metadata and binary PDF document Blobs directly in local IndexedDB.
+Offline: Supabase remains authoritative. IndexedDB stores cached trip records and documents, while current offline interactions are read-only; do not claim full local CRUD or Budget mutation replay without implementation and device verification.
+

@@ -1,0 +1,231 @@
+{
+  "version": 2,
+  "assets": [
+    {
+      "id": "onboarding-welcome",
+      "title": "Welcome to Korea",
+      "path": "public/illustrations/onboarding/onboarding-welcome.webp",
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "bytes": 96962,
+      "sha256": "9be1e5214df66df71e1dbeb2df7a2acca1f8e986b75c4605a04c33df0de6c48d",
+      "background": {
+        "path": "design-source/masters/batch-04-onboarding-v2/backgrounds/onboarding-welcome.png",
+        "native_dimensions": [
+          395,
+          514
+        ],
+        "crop_box": [
+          70,
+          14,
+          465,
+          528
+        ],
+        "upscaled": true
+      },
+      "mascot": {
+        "archive_entry": "public/mascots/dubu/dubu-welcome.png",
+        "source_path": "design-source/masters/batch-04-onboarding-v2/mascot-sources/dubu-welcome.png",
+        "sha256": "90501bb0e56b38d9b17f8f9c7220c3bc2580b3cbb59f436ea3b2644cd9c3f4e8",
+        "placement": [
+          314,
+          756
+        ],
+        "rendered_dimensions": [
+          452,
+          562
+        ],
+        "source_alpha_crop": [
+          174,
+          92,
+          849,
+          932
+        ]
+      },
+      "master": "design-source/masters/batch-04-onboarding-v2/composites/onboarding-welcome.png"
+    },
+    {
+      "id": "onboarding-ai",
+      "title": "Meet Dubu",
+      "path": "public/illustrations/onboarding/onboarding-ai.webp",
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "bytes": 36440,
+      "sha256": "4a24772586d0f658bc870d95cb01ad59f9c8dd38b1c7bccbc8fbbc8af6f9ce33",
+      "background": {
+        "path": "design-source/masters/batch-04-onboarding-v2/backgrounds/onboarding-ai.png",
+        "native_dimensions": [
+          393,
+          514
+        ],
+        "crop_box": [
+          527,
+          14,
+          920,
+          528
+        ],
+        "upscaled": true
+      },
+      "mascot": {
+        "archive_entry": "public/mascots/dubu/dubu-happy.png",
+        "source_path": "design-source/masters/batch-04-onboarding-v2/mascot-sources/dubu-happy.png",
+        "sha256": "ce37a748ce551f78ecb60f77b5fb268111cead8c69e950405ba17c8a1d03087e",
+        "placement": [
+          308,
+          747
+        ],
+        "rendered_dimensions": [
+          464,
+          521
+        ],
+        "source_alpha_crop": [
+          138,
+          92,
+          886,
+          932
+        ]
+      },
+      "master": "design-source/masters/batch-04-onboarding-v2/composites/onboarding-ai.png"
+    },
+    {
+      "id": "onboarding-trip",
+      "title": "Plan your adventure",
+      "path": "public/illustrations/onboarding/onboarding-trip.webp",
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "bytes": 77272,
+      "sha256": "51c83e3858a79dfc6c3369057edad5c2f45393aaf6c327ce38e654b6d39f2655",
+      "background": {
+        "path": "design-source/masters/batch-04-onboarding-v2/backgrounds/onboarding-trip.png",
+        "native_dimensions": [
+          395,
+          514
+        ],
+        "crop_box": [
+          982,
+          14,
+          1377,
+          528
+        ],
+        "upscaled": true
+      },
+      "mascot": {
+        "archive_entry": "public/mascots/dubu/dubu-exploring.png",
+        "source_path": "design-source/masters/batch-04-onboarding-v2/mascot-sources/dubu-exploring.png",
+        "sha256": "7e116d039eed98632766732925ec84ace31c1874eaf770dc7bb363b95adb4371",
+        "placement": [
+          332,
+          813
+        ],
+        "rendered_dimensions": [
+          438,
+          562
+        ],
+        "source_alpha_crop": [
+          184,
+          92,
+          839,
+          932
+        ]
+      },
+      "master": "design-source/masters/batch-04-onboarding-v2/composites/onboarding-trip.png"
+    },
+    {
+      "id": "onboarding-budget",
+      "title": "Make your budget",
+      "path": "public/illustrations/onboarding/onboarding-budget.webp",
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "bytes": 66130,
+      "sha256": "eb5c8d7b5d766693b8a728d6844cf7eab136edadcc69f4c31e1002b074e014f0",
+      "background": {
+        "path": "design-source/masters/batch-04-onboarding-v2/backgrounds/onboarding-budget.png",
+        "native_dimensions": [
+          415,
+          514
+        ],
+        "crop_box": [
+          267,
+          551,
+          682,
+          1065
+        ],
+        "upscaled": true
+      },
+      "mascot": {
+        "archive_entry": "public/mascots/dubu/dubu-thinking.png",
+        "source_path": "design-source/masters/batch-04-onboarding-v2/mascot-sources/dubu-thinking.png",
+        "sha256": "d2d2c02dabc7ae651641403f47556581062cb6c8e24540cf8bc4c14b5d1e08b5",
+        "placement": [
+          339,
+          813
+        ],
+        "rendered_dimensions": [
+          423,
+          562
+        ],
+        "source_alpha_crop": [
+          196,
+          92,
+          828,
+          932
+        ]
+      },
+      "master": "design-source/masters/batch-04-onboarding-v2/composites/onboarding-budget.png"
+    },
+    {
+      "id": "onboarding-ready",
+      "title": "Adventure unlocked",
+      "path": "public/illustrations/onboarding/onboarding-ready.webp",
+      "dimensions": [
+        1080,
+        1440
+      ],
+      "bytes": 87964,
+      "sha256": "3751b69c6630bb6dba1b8d3be0c19900af92342b2313474b5767987c9a2a78c8",
+      "background": {
+        "path": "design-source/masters/batch-04-onboarding-v2/backgrounds/onboarding-ready.png",
+        "native_dimensions": [
+          413,
+          514
+        ],
+        "crop_box": [
+          760,
+          551,
+          1173,
+          1065
+        ],
+        "upscaled": true
+      },
+      "mascot": {
+        "archive_entry": "public/mascots/dubu/dubu-celebrating.png",
+        "source_path": "design-source/masters/batch-04-onboarding-v2/mascot-sources/dubu-celebrating.png",
+        "sha256": "af444f2657c7d5430ce9cd087d5d999c798506a07a1986cdb6395f0396f6cdd4",
+        "placement": [
+          319,
+          824
+        ],
+        "rendered_dimensions": [
+          464,
+          541
+        ],
+        "source_alpha_crop": [
+          152,
+          92,
+          872,
+          932
+        ]
+      },
+      "master": "design-source/masters/batch-04-onboarding-v2/composites/onboarding-ready.png"
+    }
+  ],
+  "status": "visual approval pending"
+}

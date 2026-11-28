@@ -1,18 +1,26 @@
 # Architecture
-One Next.js App Router monolith on Vercel, Node runtime for AI/crypto/PDF, TypeScript strict, npm. Supabase PostgreSQL/Auth/private Storage. Tailwind/shadcn/Lucide, TanStack Query where client cache useful, React Hook Form/Zod, date-fns with timezone-aware utilities, Motion/Embla/dnd-kit when needed, React Leaflet pending map spike, React-pdf, IndexedDB/service worker, Vitest/Playwright.
+Standalone, local-first Progressive Web App (PWA) hosted on Vercel. Next.js App Router, TypeScript strict, npm, Tailwind CSS, Dexie.js (IndexedDB) as primary database, official `@google/genai` SDK for BYOK online AI capabilities. One modular monolith; no Supabase runtime dependency.
 
-Browser → authenticated Next.js route handlers → domain services → Supabase (user-scoped RLS). AI gateway → credential service → Gemini adapter → typed tool executor → domain read/proposal services. No browser Gemini key storage or direct model SQL. Database remains source of truth. Privileged service key only narrowly scoped cleanup/credential operations; validate session and ownership first. PDF direct upload to private bucket via authorized path; server reads by document ID. Avoid large payloads through Vercel functions. Bounded requests, cancellation and retry.
+All UI components interact through Repository Interfaces (`ITripRepository`, `IProfileRepository`, `IBudgetRepository`, `IBookingRepository`, `IItineraryRepository`, `IPackingRepository`, `IResearchRepository`) to decouple UI from storage.
 
 ```text
-src/app/(public)/, (auth)/, (app)/trips/[tripId]/...
-src/app/api/v1/...
-src/features/{profile,trips,budget,bookings,itinerary,packing,research,chat,offline}/
-src/components/{ui,layout,brand}/
-src/lib/{supabase,validation,money,dates,pdf,offline,ai}/
-src/lib/ai/{providers,orchestrator,prompts,tools,schemas,policies,services}/
-supabase/migrations/; tests/{unit,integration,e2e}/; public/{brand,mascots,images,illustrations}/
+src/
+├── app/                           # Next.js App Router (PWA routes)
+│   ├── (app)/                     # Main app views (Trips, Overview, Budget, Bookings, Itinerary, Packing, Research, Chat, Offline)
+│   └── api/v1/                    # Lightweight helper APIs & BYOK Gemini proxy
+├── components/                    # Base UI, layout (5-tab bar, header, sidebar), brand & Dubu
+├── features/                      # Domain logic & business rules
+├── lib/
+│   ├── db/                        # Dexie.js IndexedDB database & repositories
+│   │   ├── dexie-db.ts            # XmasTripDB instance & schema versioning
+│   │   └── repositories/          # Local repositories implementing Repository Interfaces
+│   ├── ai/                        # Crypto BYOK service, tools registry, Gemini adapter
+│   ├── money/                     # Deterministic integer minor unit calculator
+│   ├── offline/                   # Backup & Restore (.json / .zip), Service Worker manager
+│   └── pdf/                       # Print-friendly CJK PDF generator
+└── types/                         # TypeScript domain entities & DTOs
 ```
 
-Routes: /, /login, /auth/callback, /onboarding, /privacy, /trips, /settings/{profile,ai,account}, /trips/[tripId]/{overview,details,itinerary,budget,bookings,packing,research,chat,offline}. Server components for initial secure reads; client components for interactions. Never cache authenticated pages publicly. Domain services shared by manual APIs and AI proposals. Use migrations, generated DB types, stable IDs, UTC timestamps and IANA timezone identifiers. Store local activity date/time plus timezone; international flights have separate departure and arrival zones. Use decimal/minor unit arithmetic.
+Routes: `/`, `/login`, `/onboarding`, `/privacy`, `/trips`, `/settings/{profile,ai,account}`, `/trips/[tripId]/{overview,itinerary,budget,bookings,packing,offline,chat,research}`.
+Client components use reactive Dexie `useLiveQuery` hooks for instant local UI updates. The 4th tab navigation directs users to `/offline` (Offline Travel Hub), while `/research` is preserved for backward data compatibility. Service worker (`public/sw.js`) pre-caches all static assets, HTML routes, fonts, and the **100 visual production assets** in `public/`.
 
-Map spike: licensed tile provider with attribution, verified coordinates only; no bulk tile download; external Naver/Kakao navigation links. Offline map not required. Validate model compatibility, streaming, citation persistence terms, Vercel timeouts and PDF font embedding before production.

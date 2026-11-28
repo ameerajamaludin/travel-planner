@@ -1,0 +1,200 @@
+[
+  {
+    "id": "dubu-welcome",
+    "path": "/mascots/dubu/dubu-welcome.png",
+    "source": "AI-generated original; alpha cleanup and reframing",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "Onboarding and dashboard greeting",
+    "original_size": [
+      1254,
+      1254
+    ],
+    "original_zero_alpha_percent": 62.78,
+    "bytes": 406384,
+    "transparent_percent": 64.09,
+    "alpha_bbox": [
+      174,
+      92,
+      849,
+      932
+    ]
+  },
+  {
+    "id": "dubu-thinking",
+    "path": "/mascots/dubu/dubu-thinking.png",
+    "source": "AI-generated original; alpha cleanup and reframing",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "AI loading",
+    "original_size": [
+      1254,
+      1254
+    ],
+    "original_zero_alpha_percent": 70.65,
+    "bytes": 327916,
+    "transparent_percent": 73.43,
+    "alpha_bbox": [
+      196,
+      92,
+      828,
+      932
+    ]
+  },
+  {
+    "id": "dubu-happy",
+    "path": "/mascots/dubu/dubu-happy.png",
+    "source": "AI-generated original; alpha cleanup and reframing",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "Successful actions",
+    "original_size": [
+      1254,
+      1254
+    ],
+    "original_zero_alpha_percent": 0.01,
+    "bytes": 395071,
+    "transparent_percent": 67.63,
+    "alpha_bbox": [
+      138,
+      92,
+      886,
+      932
+    ]
+  },
+  {
+    "id": "dubu-exploring",
+    "path": "/mascots/dubu/dubu-exploring.png",
+    "source": "AI-generated original; alpha cleanup and reframing",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "Research and travel discovery",
+    "original_size": [
+      1254,
+      1254
+    ],
+    "original_zero_alpha_percent": 57.91,
+    "bytes": 442756,
+    "transparent_percent": 64.18,
+    "alpha_bbox": [
+      184,
+      92,
+      839,
+      932
+    ]
+  },
+  {
+    "id": "dubu-celebrating",
+    "path": "/mascots/dubu/dubu-celebrating.png",
+    "source": "AI-generated original; alpha cleanup and reframing",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "Packing and itinerary milestones",
+    "original_size": [
+      1254,
+      1254
+    ],
+    "original_zero_alpha_percent": 18.57,
+    "bytes": 368464,
+    "transparent_percent": 71.06,
+    "alpha_bbox": [
+      152,
+      92,
+      872,
+      932
+    ]
+  },
+  {
+    "id": "dubu-offline",
+    "path": "/mascots/dubu/dubu-offline.png",
+    "source": "AI-generated original; alpha cleanup and reframing",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "Offline state",
+    "original_size": [
+      1254,
+      1254
+    ],
+    "original_zero_alpha_percent": 55.3,
+    "bytes": 530356,
+    "transparent_percent": 52.67,
+    "alpha_bbox": [
+      92,
+      103,
+      932,
+      920
+    ]
+  },
+  {
+    "id": "dubu-standing",
+    "path": "/mascots/dubu/dubu-standing.png",
+    "source": "AI-generated original; alpha cleanup and reframing",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "Neutral full-body reference",
+    "original_size": [
+      1254,
+      1254
+    ],
+    "original_zero_alpha_percent": 65.3,
+    "bytes": 375365,
+    "transparent_percent": 64.91,
+    "alpha_bbox": [
+      213,
+      92,
+      810,
+      932
+    ]
+  },
+  {
+    "id": "dubu-avatar",
+    "path": "/mascots/dubu/dubu-avatar.svg",
+    "source": "Hand-authored editable vector based on approved reference",
+    "format": "SVG",
+    "viewBox": "0 0 146 146",
+    "transparent": true,
+    "usage": "Chat avatar",
+    "bytes": 1010
+  },
+  {
+    "id": "dubu-with-luggage",
+    "path": "/mascots/dubu/dubu-with-luggage.png",
+    "source": "Hand-authored vector illustration; raster export",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "Trip creation and departure countdown",
+    "bytes": 56671,
+    "transparent_percent": 66.47,
+    "alpha_bbox": [
+      138,
+      128,
+      876,
+      943
+    ]
+  },
+  {
+    "id": "dubu-snowman",
+    "path": "/mascots/dubu/dubu-snowman.png",
+    "source": "Hand-authored vector illustration; raster export",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "usage": "Seasonal decoration",
+    "bytes": 68734,
+    "transparent_percent": 64.45,
+    "alpha_bbox": [
+      127,
+      120,
+      958,
+      927
+    ]
+  }
+]

@@ -1,0 +1,167 @@
+{
+  "batch": "07",
+  "style": "hand-painted Korean winter travel journal",
+  "status": "7 standalone, 1 provisional",
+  "assets": [
+    {
+      "id": "collection-food",
+      "title": "Foodie finds",
+      "status": "standalone",
+      "source": "design-source/masters/batch-07-collections/collection-food.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "0d46be7acb7c44aec04b464a2c7c97468428f3f4659c7cac7bf58976b20cdaaf",
+      "path": "public/images/collections/collection-food.webp",
+      "dimensions": [
+        800,
+        600
+      ],
+      "bytes": 139580,
+      "sha256": "402d0c885e9bacc56967970afc3562d708160f3e93451aac7ce4c923ec785058",
+      "provenance": "AI-generated decorative illustration",
+      "note": "Original master preserved; 4:3 crop for app card."
+    },
+    {
+      "id": "collection-cafes",
+      "title": "Cosy cafes",
+      "status": "standalone",
+      "source": "design-source/masters/batch-07-collections/collection-cafes.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "156798c9fa64c343b4e3d3e6a4f5e6f3f7a6295093d88fe3fd57fb1ef600f40a",
+      "path": "public/images/collections/collection-cafes.webp",
+      "dimensions": [
+        800,
+        600
+      ],
+      "bytes": 157074,
+      "sha256": "8e196d23f1bd71a7030b22caaffaf87809da2b7a5ccfa43386ad7a4c179e6e02",
+      "provenance": "AI-generated decorative illustration",
+      "note": "Original master preserved; 4:3 crop for app card."
+    },
+    {
+      "id": "collection-winterwear",
+      "title": "Winter outfits",
+      "status": "standalone",
+      "source": "design-source/masters/batch-07-collections/collection-winterwear.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "4809b7ec2d8ecd154d4fed280c5efff3a23cd2c0a83e245d4ebb16bd0795d91a",
+      "path": "public/images/collections/collection-winterwear.webp",
+      "dimensions": [
+        800,
+        600
+      ],
+      "bytes": 155336,
+      "sha256": "3ad68027c3f8f2cfaf2f5e56e1a80e8ad9549602eed6872d5c9b590a4ad8eee1",
+      "provenance": "AI-generated decorative illustration",
+      "note": "Original master preserved; 4:3 crop for app card."
+    },
+    {
+      "id": "collection-beauty",
+      "title": "K-beauty",
+      "status": "standalone",
+      "source": "design-source/masters/batch-07-collections/collection-beauty.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "fc2c1bc3f7a32dac903c7c02da5a6b7e3f54ef9c7afcc5f658f3ea16364a3810",
+      "path": "public/images/collections/collection-beauty.webp",
+      "dimensions": [
+        800,
+        600
+      ],
+      "bytes": 120782,
+      "sha256": "6c84675acd1eea7b96308072d17a6b72a51453d6fb4618306851c9e9e4bf2a01",
+      "provenance": "AI-generated decorative illustration",
+      "note": "Original master preserved; 4:3 crop for app card."
+    },
+    {
+      "id": "collection-snow",
+      "title": "Snow adventures",
+      "status": "standalone",
+      "source": "design-source/masters/batch-07-collections/collection-snow.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "423152e02daf7561e18992277a7875820e406370de30463e0f2dd7b2a697afb6",
+      "path": "public/images/collections/collection-snow.webp",
+      "dimensions": [
+        800,
+        600
+      ],
+      "bytes": 124354,
+      "sha256": "602d8e741bd145db6c6d8d05200be15b8ec05ad8d0410f698f2e16f2f9885c9d",
+      "provenance": "AI-generated decorative illustration",
+      "note": "Original master preserved; 4:3 crop for app card."
+    },
+    {
+      "id": "collection-culture",
+      "title": "Culture & history",
+      "status": "standalone",
+      "source": "design-source/masters/batch-07-collections/collection-culture.png",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "source_sha256": "dd395c3ec63831ba8947d1e98dde9d28c8785cced28360d88101e045f58e7da3",
+      "path": "public/images/collections/collection-culture.webp",
+      "dimensions": [
+        800,
+        600
+      ],
+      "bytes": 133444,
+      "sha256": "322c0edd29073b2fd258c15942ae7279be08a7b627f47f0c26da1ba9a3f212b9",
+      "provenance": "AI-generated decorative illustration",
+      "note": "Original master preserved; 4:3 crop for app card."
+    },
+    {
+      "id": "collection-shopping",
+      "title": "Shopping treasures",
+      "status": "standalone",
+      "source": "design-source/masters/batch-07-collections/collection-shopping.png",
+      "source_dimensions": [
+        1448,
+        1086
+      ],
+      "source_sha256": "748144becfa12e35bb203ffa446f292fcf7db701fb1ad6e4e39d25968e376fd3",
+      "path": "public/images/collections/collection-shopping.webp",
+      "dimensions": [
+        800,
+        600
+      ],
+      "bytes": 129768,
+      "sha256": "806fac59fba5d3f093a2b8fc8ddb19c17ef2072a64ffc742e19e86d4898a92bf",
+      "provenance": "AI-generated decorative illustration",
+      "note": "Original master preserved; 4:3 crop for app card."
+    },
+    {
+      "id": "collection-christmas",
+      "title": "Christmas magic",
+      "status": "provisional-panel-derived",
+      "source": "design-source/drafts/batch-07-collections/collection-christmas-panel.png",
+      "source_dimensions": [
+        322,
+        487
+      ],
+      "source_sha256": "611356b52fd4a4cdfdbea175a326e5b0a70403f8d76c8621d956699d5a15b534",
+      "path": "public/images/collections/collection-christmas.webp",
+      "dimensions": [
+        800,
+        600
+      ],
+      "bytes": 51282,
+      "sha256": "479280e595cbdfa1ad7fdcb3c16c07ecd400da7be77c459d836b16afaa10ba8b",
+      "provenance": "AI-generated decorative illustration",
+      "note": "Crop from original sheet, upscaled with cream side margins; not a standalone full-resolution master."
+    }
+  ]
+}
